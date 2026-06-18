@@ -59,5 +59,12 @@ kubectl get pods
 Result
 Successfully created a single-node Kubernetes cluster and deployed a MySQL pod. The cluster was verified to be in a healthy state with all required components running.
 
+## Screenshots
+
+### Cluster Verification
+
+The screenshot below shows the successful deployment of the Kubernetes single-node cluster. The node is in Ready state, Flannel CNI is running, Kubernetes system pods are healthy, and the MySQL pod has been deployed successfully.
+
+![Cluster Verification](cluster-verification.png)
 
 
